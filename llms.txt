@@ -1,0 +1,47 @@
+# Sayr Smart Systems (سَيْر للأنظمة الذكية)
+
+> Sayr Smart Systems in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.
+
+Sayr Smart Systems is a company based in Qurtubah, Riyadh, Saudi Arabia, founded in 2025. It studies how a team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate workflows between existing tools. It works in Arabic and English with businesses across Saudi Arabia.
+
+## Pages
+- [Arabic home page](https://sayr-company.vercel.app/): the full website in Arabic
+- [English home page](https://sayr-company.vercel.app/en/): the full website in English
+- [Live demo: talk to a digital employee](https://sayr-company.vercel.app/en/#try): try a digital employee by text chat or voice call for a restaurant, a dental clinic, a real-estate office and an online store, and watch each request get recorded in the system
+- [Book a free 30-minute intro meeting](https://sayr-company.vercel.app/en/#book)
+- [Privacy notice](https://sayr-company.vercel.app/en/privacy.html)
+
+## Services
+- **Internal management systems (أنظمة الإدارة الداخلية)**: One system for your customers, sales, inventory and staff, built around how you work instead of bending your work to a ready-made product. Includes: A web system with permissions for each team role; A dashboard with the numbers that matter; Team training and usage documentation.
+- **Dashboards and reporting (لوحات المتابعة والتقارير)**: A live dashboard connected to your data that shows progress, delays and key numbers, so management can make decisions without waiting for a report. Includes: A live KPI dashboard; Connection to your current data sources; Periodic reports sent automatically.
+- **AI agents (وكلاء الذكاء الاصطناعي)**: An agent that takes over one specific repetitive task, such as reading, classifying, writing or generating voice, with its output reviewed by a person before approval. Includes: An agent trained on your actual case; A review and approval cycle before full rollout; A report on performance and time saved.
+- **System integration and workflow automation (ربط الأنظمة وأتمتة سير العمل)**: We connect your existing tools through APIs, so data moves between systems on its own instead of being entered twice. Includes: A map of the current and target workflow; Integration and automation between tools; Documentation that makes future maintenance easy.
+
+## Past work
+- **The office's financial and legal management system** (Yaseen K. Khayyat Law Office): Transactions, contracts, invoices and reports in one system. An internal system that brings the office's finances and contracts together: every income and expense with its category and attachments, every contract with its term, value and status, and every invoice with what has been paid and what remains, plus a dashboard that shows the full picture in real time.
+- **A company website with appointment booking** (Haider & Alyan Audit and Consulting): Booking in three steps, in Arabic and English. A website that presents the firm's audit, zakat, tax and advisory services, its two partners and its offices in Sana'a and Jeddah. Clients choose the meeting type, format and day, shown in both Gregorian and Hijri dates; the request goes straight to the office and the meeting can be added to their calendar.
+- **Mozn accounting & management system** (Mozn Beverages): 13 modules in one system. A start-up needed control over its sales, purchasing, inventory and staff from day one. The system brings it all into one dashboard showing net profit and receivables, and alerts the team when any product reaches its minimum stock level. Link: https://mozn-system.vercel.app/dashboard
+- **Dubbing project dashboard** (Rowwad Translation): From two weeks to about 4 days. A multilingual dubbing project with overlapping stages. We designed a stage-gate workflow and built a live dashboard showing each clip's status in every language, which cut delivery time and reduced post-delivery issues by about 97%. Link: https://dub-dashboard.up.railway.app/
+- **Qumair: your companion in space** (AI Club, Arab Open University): 110 questions, two characters, two voices. A learning companion with a 3D character that talks with students and visitors, by voice or text, about space and Saudi Arabia's achievements in it, with a live voice assistant for each section. Link: https://al-shuaibi.github.io/qumair/
+- **Arabic voice-over AI agent** (Rowwad Translation): 200+ audio clips in a single day. An AI agent that chains several tools together: Claude proofreads the script, ElevenLabs generates the voice, Gemini checks every clip, and Google Apps Script manages the batches. After two weeks of training and review, the quality was approved and production began.
+- **Content production management system** (Built on Google Sheets): Automatic task assignment, capped at 3 projects per editor. Tracks video production and translation through 5 statuses, from script upload to approval, with a live progress dashboard and per-editor stats. Link: https://docs.google.com/spreadsheets/d/1KnVoMXSWj8kYffUcthuSxsKolu4Aml0K0Fh233zX89U/edit?usp=sharing
+
+## In development
+- **An end-to-end operations system: from site measurements to handover and collection** (Lambart, wood and carpentry): The system runs on Google Sheets, and the management dashboard is connected to it and reads its data automatically. Each department works in its own stage, and the system opens the next step by itself: issued measurements open a quote, a sent quote opens negotiation, and an agreement opens execution and the payment schedule. It then sends projects and their statuses to employees' accounts, so each employee receives what belongs to their role.
+- **Dhimma: your receivables tracked, not left to memory** (A cloud platform for collecting receivables): A platform that follows up on outstanding receivables for businesses that sell on credit: it reminds customers on time and tracks their payment promises until the money arrives.
+
+## How they work
+A six-stage journey in three phases (Understand, Prove, Build & run), with a sign-off gate between phases: Intro meeting → Diagnosis and blueprint → Foundation and prototype → Test and refine → Build and launch → Support and growth. Every engagement is covered by a written agreement; options: Diagnosis (A study of your workflow and a written implementation plan that stays yours, even if you build it with someone else.); Defined-scope project (An agreement that sets out the scope, deliverables and acceptance criteria, with delivery in stages.); Support and development (Ongoing maintenance and improvements after launch, with priority response.)
+
+## FAQ
+- **Who owns the system after handover?** You do: the code, the data and the accounts, as set out in the agreement.
+- **How do you handle our data?** We work with the minimum access the task needs, sign an NDA on request, and follow the Saudi Personal Data Protection Law.
+- **Do we need to replace our current systems?** Usually not. We start with what you use today and connect it, and only suggest replacing a tool for a clear reason we explain to you.
+- **How long does a project take?** It depends on the scope. We set the full timeline in the diagnosis plan and start with a prototype you can evaluate before the full build.
+- **What happens after handover?** Team training and documentation, a support period set in the agreement, then maintenance and development as you need them.
+- **Is there a written agreement?** Yes. Every project has an agreement setting scope, deliverables and acceptance criteria.
+
+## Contact
+- WhatsApp: +966 56 351 2112 (https://wa.me/966563512112)
+- Location: Qurtubah, Riyadh, Saudi Arabia — meetings online or in person in Riyadh
+- Replies within one business day; the first meeting is a free 30 minutes.
