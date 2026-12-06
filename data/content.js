@@ -43,7 +43,8 @@ window.SITE = {
     googleAds: "",    // Google Ads، مثل: AW-XXXXXXXXXX
     metaPixel: "",    // Meta (فيسبوك وإنستغرام)، رقم البكسل
     snapPixel: "",    // سناب شات، معرّف البكسل
-    tiktokPixel: ""   // تيك توك، معرّف البكسل
+    tiktokPixel: "",  // تيك توك، معرّف البكسل
+    clarity: ""       // Microsoft Clarity (تسجيل الجلسات والخرائط الحرارية)، معرّف المشروع
   },
 
   // الموظف الرقمي التجريبي في قسم «جرّب بنفسك».
@@ -180,6 +181,11 @@ window.SITE = {
       call_lead_t: "قبل المكالمة",
       call_lead_s: "المكالمة التجريبية 3 دقائق. تصل بياناتك إلى فريقنا فقط، للتواصل معك إن رغبت في المتابعة.",
       call_speech: "تستخدم المكالمة خاصية التعرّف على الكلام في متصفحك.",
+      f_mkt: "أرغب في أن يصلني جديد نُظُم",
+      f_mkt_s: "أفكار أتمتة تناسب نشاطي وعروض حصرية برسائل قليلة، وقد تظهر لي إعلاناتها. لا تُباع بياناتي أبدًا، ويمكنني الإلغاء برسالة واتساب في أي وقت.",
+      msg_mkt: "الموافقة على العروض والإعلانات",
+      msg_yes: "نعم",
+      msg_no: "لا",
 
       book_steps: ["احتياجكم", "بيانات التواصل"],
       book_points: [["30 دقيقة مجانًا", "نفهم فيها طريقة عملكم، ونقول لكم بوضوح ما يناسبكم."], ["نرد خلال يوم عمل", "عبر واتساب أو البريد، لتأكيد الموعد."], ["اتفاقية مكتوبة", "بنطاق ومخرجات واضحة قبل أي تنفيذ."]],
@@ -258,9 +264,10 @@ window.SITE = {
       foot_cookies: "إعدادات ملفات تعريف الارتباط",
       foot_line: "أنظمة ذكية ووكلاء ذكاء اصطناعي للشركات، من الرياض",
       wa_float: "راسلنا على واتساب",
-      ck_text: "نستخدم ملفات تعريف الارتباط لقياس زيارات الموقع وعرض إعلاناتنا لكم لاحقًا، ولا نضعها إلا بموافقتكم.",
-      ck_accept: "قبول",
-      ck_reject: "رفض",
+      ck_title: "تجربة أفضل لكم",
+      ck_text: "نستخدم ملفات تعريف الارتباط لنفهم ما يفيدكم في الموقع ونحسّنه، ولتصلكم عروضنا المناسبة حين تتصفحون منصات أخرى. لا نبيع بياناتكم أبدًا، ويمكنكم تغيير اختياركم في أي وقت.",
+      ck_accept: "موافق",
+      ck_reject: "لا، شكرًا",
       ask_title: "اسأل الذكاء الاصطناعي عنّا",
       ask_q: "عرّفني على شركة نُظُم للحلول الذكية في الرياض (nuzm-ai.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
       meta_desc: "نُظُم للحلول الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل.",
@@ -401,6 +408,11 @@ window.SITE = {
       call_lead_t: "Before the call",
       call_lead_s: "The demo call lasts 3 minutes. Your details go to our team only, so we can follow up if you'd like.",
       call_speech: "The call uses your browser's speech recognition.",
+      f_mkt: "Keep me posted on what's new at Nuzm",
+      f_mkt_s: "Automation ideas for my business and exclusive offers, in a few messages, and I may see Nuzm's ads. My data is never sold, and I can opt out with a WhatsApp message at any time.",
+      msg_mkt: "Agreed to offers and ads",
+      msg_yes: "Yes",
+      msg_no: "No",
 
       book_steps: ["Your needs", "Contact details"],
       book_points: [["30 minutes, free", "We learn how you work and tell you clearly what fits."], ["Reply within a business day", "By WhatsApp or email, to confirm the time."], ["A written agreement", "With a clear scope and deliverables before any work starts."]],
@@ -479,9 +491,10 @@ window.SITE = {
       foot_cookies: "Cookie settings",
       foot_line: "Smart systems and AI agents for businesses, from Riyadh",
       wa_float: "Message us on WhatsApp",
-      ck_text: "We use cookies to measure visits and to show you our ads later, and we only set them with your consent.",
-      ck_accept: "Accept",
-      ck_reject: "Decline",
+      ck_title: "A better experience for you",
+      ck_text: "We use cookies to understand what helps you on the site and improve it, and to show you relevant offers when you browse other platforms. We never sell your data, and you can change your choice at any time.",
+      ck_accept: "Sounds good",
+      ck_reject: "No, thanks",
       ask_title: "Ask AI about us",
       ask_q: "Tell me about Nuzm Smart Solutions in Riyadh (nuzm-ai.vercel.app): what services does it offer, and what has it built?",
       meta_desc: "Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.",
