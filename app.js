@@ -703,6 +703,7 @@
     lines.push(t("msg_type") + ": " + typeLabel);
     if (visit && day && time) lines.push(t("msg_when") + ": " + day.getAttribute("data-label") + sep + time.getAttribute("data-label"));
     if (topic) lines.push(t("msg_topic") + ": " + topic);
+    lines.push(t("msg_mkt") + ": " + t($("#f-mkt").checked ? "msg_yes" : "msg_no"));
     var src = sourceLine(); if (src) lines.push(t("msg_source") + ": " + src);
     return { text: lines.join("\n"), name: name, email: email, visit: visit };
   }
@@ -989,10 +990,10 @@
     if (m === "call") showCallUI();
     else { endCall(); $("#ph-call").hidden = true; $("#ph-lead").hidden = true; }
   }
-  function sendLead(name, phone) {
+  function sendLead(name, phone, mkt) {
     if (!S.contact.formKey) return;
     var p = AG.profiles[tryBiz];
-    var text = [t("call_lead_t") + " (" + t("try_call") + ")", t("msg_name") + ": " + name, t("msg_phone") + ": " + cleanPhone(phone), "", L(p.name) + " · " + L(p.kind)];
+    var text = [t("call_lead_t") + " (" + t("try_call") + ")", t("msg_name") + ": " + name, t("msg_phone") + ": " + cleanPhone(phone), t("msg_mkt") + ": " + t(mkt ? "msg_yes" : "msg_no"), "", L(p.name) + " · " + L(p.kind)];
     var src = sourceLine(); if (src) text.push(t("msg_source") + ": " + src);
     fetch("https://api.web3forms.com/submit", {
       method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -1020,7 +1021,8 @@
       if (!n) { err.textContent = t("err_name"); err.hidden = false; $("#lead-name").focus(); return; }
       if (!phoneOk(ph)) { err.textContent = t("err_phone"); err.hidden = false; $("#lead-phone").focus(); return; }
       err.hidden = true; leadDone = true;
-      sendLead(n, ph);
+      sendLead(n, ph, $("#lead-mkt").checked);
+      if ($("#lead-mkt").checked) $("#f-mkt").checked = true;
       if (!$("#f-name").value) $("#f-name").value = n;
       if (!$("#f-phone").value) $("#f-phone").value = cleanPhone(ph);
       showCallUI(); startCall();
@@ -1076,6 +1078,13 @@
       })(window, "ttq");
       window.ttq.load(T.tiktokPixel); window.ttq.page();
     }
+    if (T.clarity) {
+      (function (c, l, a, r, i) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        var s = l.createElement(r); s.async = 1; s.src = "https://www.clarity.ms/tag/" + i; l.head.appendChild(s);
+      })(window, document, "clarity", "script", T.clarity);
+      window.clarity("consent");
+    }
   }
   // lead = booking or call request sent; contact = WhatsApp opened; demo = the digital employee was tried
   function track(ev) {
@@ -1085,6 +1094,7 @@
       if (window.fbq) { if (ev === "lead") window.fbq("track", "Lead"); else if (ev === "contact") window.fbq("track", "Contact"); else window.fbq("trackCustom", "TryDemo"); }
       if (window.snaptr) window.snaptr("track", ev === "lead" ? "SIGN_UP" : ev === "contact" ? "CUSTOM_EVENT_1" : "CUSTOM_EVENT_2");
       if (window.ttq) window.ttq.track(ev === "lead" ? "SubmitForm" : ev === "contact" ? "Contact" : "ClickButton");
+      if (window.clarity) window.clarity("event", ev === "lead" ? "lead" : ev === "contact" ? "whatsapp" : "try_demo");
     } catch (e) {}
   }
   function bindConsent() {
