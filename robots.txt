@@ -27,4 +27,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://sayr-company.vercel.app/sitemap.xml
+Sitemap: https://nuzm-ai.vercel.app/sitemap.xml

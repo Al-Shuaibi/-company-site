@@ -5,11 +5,11 @@
 Nuzm Smart Solutions is a company based in Qurtubah, Riyadh, Saudi Arabia, founded in 2025. It studies how a team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate workflows between existing tools. It works in Arabic and English with businesses across Saudi Arabia.
 
 ## Pages
-- [Arabic home page](https://sayr-company.vercel.app/): the full website in Arabic
-- [English home page](https://sayr-company.vercel.app/en/): the full website in English
-- [Live demo: talk to a digital employee](https://sayr-company.vercel.app/en/#try): try a digital employee by text chat or voice call for a restaurant, a dental clinic, a real-estate office and an online store, and watch each request get recorded in the system
-- [Book a free 30-minute intro meeting](https://sayr-company.vercel.app/en/#book)
-- [Privacy notice](https://sayr-company.vercel.app/en/privacy.html)
+- [Arabic home page](https://nuzm-ai.vercel.app/): the full website in Arabic
+- [English home page](https://nuzm-ai.vercel.app/en/): the full website in English
+- [Live demo: talk to a digital employee](https://nuzm-ai.vercel.app/en/#try): try a digital employee by text chat or voice call for a restaurant, a dental clinic, a real-estate office and an online store, and watch each request get recorded in the system
+- [Book a free 30-minute intro meeting](https://nuzm-ai.vercel.app/en/#book)
+- [Privacy notice](https://nuzm-ai.vercel.app/en/privacy.html)
 
 ## Services
 - **Internal management systems (أنظمة الإدارة الداخلية)**: One system for your customers, sales, inventory and staff, built around how you work instead of bending your work to a ready-made product. Includes: A web system with permissions for each team role; A dashboard with the numbers that matter; Team training and usage documentation.
