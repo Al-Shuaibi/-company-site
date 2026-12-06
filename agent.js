@@ -1,6 +1,6 @@
 /*
   الموظف الرقمي التجريبي: بيانات الأنشطة الوهمية ومحرك محادثة بسيط يعمل داخل المتصفح بلا أي مفاتيح.
-  يستخدمه الموقع (window.SayrAgent) ودالة الذكاء الاصطناعي الاختيارية في api/agent.js.
+  يستخدمه الموقع (window.NuzmAgent) ودالة الذكاء الاصطناعي الاختيارية في api/agent.js.
   الأنشطة والأسعار هنا وهمية للتجربة فقط.
 */
 (function (root) {
@@ -500,5 +500,5 @@
 
   var API = { profiles: P, Session: Session, labels: LABEL, ask: ASK, norm: norm, numberWords: numberWords, order: ["restaurant", "clinic", "realestate", "store"] };
   if (typeof module !== "undefined" && module.exports) module.exports = API;
-  else root.SayrAgent = API;
+  else root.NuzmAgent = API;
 })(typeof window !== "undefined" ? window : this);
