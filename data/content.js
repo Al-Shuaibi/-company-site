@@ -34,7 +34,7 @@ window.SITE = {
   },
 
   // رابط الموقع الأساسي (يُستخدم في بيانات محركات البحث). غيّره عند ربط الدومين.
-  site: "https://sayr-company.vercel.app",
+  site: "https://nuzm-ai.vercel.app",
 
   // إعلانات إعادة الاستهداف: ضع المعرّفات من حساباتك الإعلانية.
   // لا يُحمَّل أي منها إلا بعد أن يضغط الزائر «قبول» في شريط ملفات تعريف الارتباط.
@@ -262,7 +262,7 @@ window.SITE = {
       ck_accept: "قبول",
       ck_reject: "رفض",
       ask_title: "اسأل الذكاء الاصطناعي عنّا",
-      ask_q: "عرّفني على شركة نُظُم للحلول الذكية في الرياض (sayr-company.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
+      ask_q: "عرّفني على شركة نُظُم للحلول الذكية في الرياض (nuzm-ai.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
       meta_desc: "نُظُم للحلول الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل.",
       og_desc: "ندرس طريقة عملكم، ثم نبني النظام الذي يختصرها. جرّبوا الموظف الرقمي بأنفسكم.",
 
@@ -483,7 +483,7 @@ window.SITE = {
       ck_accept: "Accept",
       ck_reject: "Decline",
       ask_title: "Ask AI about us",
-      ask_q: "Tell me about Nuzm Smart Solutions in Riyadh (sayr-company.vercel.app): what services does it offer, and what has it built?",
+      ask_q: "Tell me about Nuzm Smart Solutions in Riyadh (nuzm-ai.vercel.app): what services does it offer, and what has it built?",
       meta_desc: "Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.",
       og_desc: "We study how your team works, then build the system that streamlines it. Try the digital employee yourself.",
 
