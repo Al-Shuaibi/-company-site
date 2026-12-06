@@ -459,7 +459,7 @@
     svg.setAttribute("direction", rtl ? "rtl" : "ltr");
     var ins = t("map_in"), outs = t("map_out"), core = t("map_core");
     var W = narrow ? 360 : 600;
-    var s = narrow ? { h: 34, f: 12.5, pad: 10, ico: 14, gap: 6, r: 10 } : { h: 44, f: 16, pad: 15, ico: 18, gap: 9, r: 12 };
+    var s = narrow ? { h: 34, f: 12.5, pad: 10, ico: 14, gap: 6, r: 1.5 } : { h: 44, f: 16, pad: 15, ico: 18, gap: 9, r: 2 };
     var hs = narrow ? { title: 16, f: 11.5, pad: 14, row: 21, head: 40 } : { title: 21, f: 14.5, pad: 18, row: 27, head: 52 };
 
     var wires = el("g", {}, svg), dots = el("g", {}, svg), nodes = el("g", {}, svg);
@@ -472,8 +472,8 @@
 
     // Hub: the system, with what it does inside
     var hub = el("g", { "class": "m-hub" }, nodes);
-    var ring = el("rect", { "class": "m-hub-ring", rx: 22 }, hub);
-    var body = el("rect", { "class": "m-hub-body", rx: 16 }, hub);
+    var ring = el("rect", { "class": "m-hub-ring", rx: 0 }, hub);
+    var body = el("rect", { "class": "m-hub-body", rx: 0 }, hub);
     var ht = el("text", { "class": "m-hub-title", "text-anchor": "middle", "dominant-baseline": "central", "font-size": hs.title }, hub);
     ht.textContent = t("map_hub");
     var rule = el("line", { "class": "m-hub-rule" }, hub);

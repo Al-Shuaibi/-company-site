@@ -138,8 +138,6 @@ window.SITE = {
 
       build_progress: "نسبة الإنجاز",
       work_open_dash: "افتح اللوحة",
-
-      try_kicker: "تجربة حيّة",
       try_title: "كلّم موظفك الرقمي الآن، كأنك عميل",
       try_lead: "موظف رقمي يرد على العملاء، ويحجز، ويسجّل الطلبات، بالكتابة أو بمكالمة صوتية. اختر نشاطًا وجرّبه بنفسك، وشاهد ما يسجّله في النظام لحظة بلحظة.",
       try_pick: "اختر النشاط",
@@ -181,6 +179,10 @@ window.SITE = {
       call_lead_t: "قبل المكالمة",
       call_lead_s: "المكالمة التجريبية 3 دقائق. تصل بياناتك إلى فريقنا فقط، للتواصل معك إن رغبت في المتابعة.",
       call_speech: "تستخدم المكالمة خاصية التعرّف على الكلام في متصفحك.",
+      tb_sheet_l: "اللوحة",
+      tb_sheet_v: "من بيانات متفرقة إلى نظام واحد",
+      tb_loc_l: "الموقع",
+      tb_loc_v: "الرياض",
       f_mkt: "أرغب في أن يصلني جديد نُظُم",
       f_mkt_s: "أفكار أتمتة تناسب نشاطي وعروض حصرية برسائل قليلة، وقد تظهر لي إعلاناتها. لا تُباع بياناتي أبدًا، ويمكنني الإلغاء برسالة واتساب في أي وقت.",
       msg_mkt: "الموافقة على العروض والإعلانات",
@@ -365,8 +367,6 @@ window.SITE = {
 
       build_progress: "Progress",
       work_open_dash: "Open the dashboard",
-
-      try_kicker: "Live demo",
       try_title: "Talk to your digital employee now, as if you were a customer",
       try_lead: "A digital employee that answers customers, books and records requests, by text or by voice call. Pick a business, try it yourself, and watch what it records in the system as it happens.",
       try_pick: "Choose a business",
@@ -408,6 +408,10 @@ window.SITE = {
       call_lead_t: "Before the call",
       call_lead_s: "The demo call lasts 3 minutes. Your details go to our team only, so we can follow up if you'd like.",
       call_speech: "The call uses your browser's speech recognition.",
+      tb_sheet_l: "Sheet",
+      tb_sheet_v: "From scattered data to one system",
+      tb_loc_l: "Location",
+      tb_loc_v: "Riyadh",
       f_mkt: "Keep me posted on what's new at Nuzm",
       f_mkt_s: "Automation ideas for my business and exclusive offers, in a few messages, and I may see Nuzm's ads. My data is never sold, and I can opt out with a WhatsApp message at any time.",
       msg_mkt: "Agreed to offers and ads",
