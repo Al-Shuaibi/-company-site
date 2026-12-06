@@ -1,8 +1,8 @@
-# Sayr Smart Systems (سَيْر للأنظمة الذكية)
+# Nuzm Smart Solutions (نُظُم للحلول الذكية)
 
-> Sayr Smart Systems in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.
+> Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.
 
-Sayr Smart Systems is a company based in Qurtubah, Riyadh, Saudi Arabia, founded in 2025. It studies how a team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate workflows between existing tools. It works in Arabic and English with businesses across Saudi Arabia.
+Nuzm Smart Solutions is a company based in Qurtubah, Riyadh, Saudi Arabia, founded in 2025. It studies how a team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate workflows between existing tools. It works in Arabic and English with businesses across Saudi Arabia.
 
 ## Pages
 - [Arabic home page](https://sayr-company.vercel.app/): the full website in Arabic

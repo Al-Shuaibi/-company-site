@@ -10,10 +10,10 @@ window.SITE = {
   since: 2025,
 
   brand: {
-    name: { ar: "سَيْر للأنظمة الذكية", en: "Sayr Smart Systems" },
+    name: { ar: "نُظُم للحلول الذكية", en: "Nuzm Smart Solutions" },
     // الاسم المختصر في شريط الموقع العلوي
-    short: { ar: "سَيْر", en: "Sayr" },
-    tagline: { ar: "نُسيّر عملك بذكاء", en: "Smart systems that keep your work moving" }
+    short: { ar: "نُظُم", en: "Nuzm" },
+    tagline: { ar: "نُنظّم عملك بذكاء", en: "Smart systems that keep your work moving" }
   },
 
   contact: {
@@ -58,7 +58,7 @@ window.SITE = {
 
   i18n: {
     ar: {
-      title: "{brand} | نُسيّر عملك بذكاء",
+      title: "{brand} | نُنظّم عملك بذكاء",
       skip: "انتقل إلى المحتوى",
       nav_services: "الخدمات",
       nav_work: "أعمال سابقة",
@@ -262,8 +262,8 @@ window.SITE = {
       ck_accept: "قبول",
       ck_reject: "رفض",
       ask_title: "اسأل الذكاء الاصطناعي عنّا",
-      ask_q: "عرّفني على شركة سَيْر للأنظمة الذكية في الرياض (sayr-company.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
-      meta_desc: "سَيْر للأنظمة الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل.",
+      ask_q: "عرّفني على شركة نُظُم للحلول الذكية في الرياض (sayr-company.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
+      meta_desc: "نُظُم للحلول الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل.",
       og_desc: "ندرس طريقة عملكم، ثم نبني النظام الذي يختصرها. جرّبوا الموظف الرقمي بأنفسكم.",
 
       wa_hello: "السلام عليكم، أرغب في الاستفسار عن خدماتكم.",
@@ -483,8 +483,8 @@ window.SITE = {
       ck_accept: "Accept",
       ck_reject: "Decline",
       ask_title: "Ask AI about us",
-      ask_q: "Tell me about Sayr Smart Systems in Riyadh (sayr-company.vercel.app): what services does it offer, and what has it built?",
-      meta_desc: "Sayr Smart Systems in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.",
+      ask_q: "Tell me about Nuzm Smart Solutions in Riyadh (sayr-company.vercel.app): what services does it offer, and what has it built?",
+      meta_desc: "Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.",
       og_desc: "We study how your team works, then build the system that streamlines it. Try the digital employee yourself.",
 
       wa_hello: "Hello, I would like to ask about your services.",

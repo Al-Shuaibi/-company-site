@@ -783,7 +783,7 @@
   }
 
   // ---------- Try the digital employee ----------
-  var AG = window.SayrAgent, tryBiz = "restaurant", tryMode = "chat", sess = null, hist = [], aiOff = false, busy = false, leadDone = false;
+  var AG = window.NuzmAgent, tryBiz = "restaurant", tryMode = "chat", sess = null, hist = [], aiOff = false, busy = false, leadDone = false;
   var BIZ_ICONS = {
     food: '<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-1.7 1.3-2.5 3.3-2.5 6v4H16v8"/>',
     tooth: '<path d="M8.5 4C6 4 4.5 5.8 4.5 8.3c0 2.4 1 3.8 1.6 6.1.6 2.3.9 5.6 2.4 5.6 1.6 0 1.4-4.5 3.5-4.5s1.9 4.5 3.5 4.5c1.5 0 1.8-3.3 2.4-5.6.6-2.3 1.6-3.7 1.6-6.1C19.5 5.8 18 4 15.5 4c-1.6 0-2.4.9-3.5.9S10.1 4 8.5 4Z"/>',
@@ -1036,15 +1036,15 @@
   var tracking = false;
   // Where a consenting visitor came from (ad campaign or referring site), sent along with their booking
   function sourceLine() {
-    if (getCookie("sayr_consent") !== "all") return "";
-    try { var o = JSON.parse(getCookie("sayr_src") || "null"); if (!o) return ""; return [o.s, o.m, o.c].filter(Boolean).join(" / ") + (o.r ? " (" + o.r + ")" : ""); } catch (e) { return ""; }
+    if (getCookie("nuzm_consent") !== "all") return "";
+    try { var o = JSON.parse(getCookie("nuzm_src") || "null"); if (!o) return ""; return [o.s, o.m, o.c].filter(Boolean).join(" / ") + (o.r ? " (" + o.r + ")" : ""); } catch (e) { return ""; }
   }
   function loadScript(src) { var s = document.createElement("script"); s.async = true; s.src = src; document.head.appendChild(s); }
   function startTracking() {
     if (tracking) return; tracking = true;
     var q = new URLSearchParams(location.search), ref = document.referrer ? new URL(document.referrer).hostname : "";
-    if (q.get("utm_source") || (!getCookie("sayr_src") && ref && ref !== location.hostname)) {
-      setCookie("sayr_src", JSON.stringify({ s: q.get("utm_source") || ref, m: q.get("utm_medium") || "", c: q.get("utm_campaign") || "", r: ref && q.get("utm_source") ? ref : "" }), 90);
+    if (q.get("utm_source") || (!getCookie("nuzm_src") && ref && ref !== location.hostname)) {
+      setCookie("nuzm_src", JSON.stringify({ s: q.get("utm_source") || ref, m: q.get("utm_medium") || "", c: q.get("utm_campaign") || "", r: ref && q.get("utm_source") ? ref : "" }), 90);
     }
     var T = S.tracking || {};
     if (T.ga4 || T.googleAds) {
@@ -1088,12 +1088,12 @@
     } catch (e) {}
   }
   function bindConsent() {
-    var ck = $("#ck"), choice = getCookie("sayr_consent");
+    var ck = $("#ck"), choice = getCookie("nuzm_consent");
     if (choice === "all") startTracking();
     if (!choice || location.hash === "#cookies") ck.hidden = false;
-    $("#ck-yes").addEventListener("click", function () { setCookie("sayr_consent", "all", 180); ck.hidden = true; startTracking(); });
+    $("#ck-yes").addEventListener("click", function () { setCookie("nuzm_consent", "all", 180); ck.hidden = true; startTracking(); });
     $("#ck-no").addEventListener("click", function () {
-      setCookie("sayr_consent", "none", 180); setCookie("sayr_src", "", 0); ck.hidden = true;
+      setCookie("nuzm_consent", "none", 180); setCookie("nuzm_src", "", 0); ck.hidden = true;
       if (tracking) location.reload(); // tags already running stop on the next page load
     });
     $("#ck-open").addEventListener("click", function () { ck.hidden = false; $("#ck-yes").focus(); });
