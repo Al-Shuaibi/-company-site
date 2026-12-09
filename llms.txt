@@ -28,6 +28,7 @@ Nuzm Smart Solutions is a company based in Qurtubah, Riyadh, Saudi Arabia, found
 
 ## In development
 - **An end-to-end operations system: from site measurements to handover and collection** (Lambart, wood and carpentry): The system runs on Google Sheets, and the management dashboard is connected to it and reads its data automatically. Each department works in its own stage, and the system opens the next step by itself: issued measurements open a quote, a sent quote opens negotiation, and an agreement opens execution and the payment schedule. It then sends projects and their statuses to employees' accounts, so each employee receives what belongs to their role.
+- **Secretary: a personal voice secretary that understands Saudi dialect** (A mobile app built by Nuzm): A voice-first mobile app. You tap the mic and speak in your own dialect: "I visited Al-Nukhba and met Saad, and I have a meeting with them next Tuesday." The app works out the type of entry, asks for what is missing such as the place and time, shows you the summary, and saves nothing until you approve. Then it reminds you before the appointment and shows your day, calendar and log in one place. Built with Flutter, Gemini Live and Supabase.
 - **Dhimma: your receivables tracked, not left to memory** (A cloud platform for collecting receivables): A platform that follows up on outstanding receivables for businesses that sell on credit: it reminds customers on time and tracks their payment promises until the money arrives.
 
 ## How they work

@@ -678,6 +678,17 @@ window.SITE = {
         { src: "assets/work/lambart-3.webp", w: 1600, h: 790, alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" } },
         { src: "assets/work/lambart-4.webp", w: 1524, h: 620, fit: "contain", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" } }
       ] },
+    { id: "secretary", status: "dev",
+      client: { ar: "تطبيق جوال من تطوير نُظُم", en: "A mobile app built by Nuzm" },
+      title: { ar: "سكرتير: سكرتير شخصي بالصوت وباللهجة السعودية", en: "Secretary: a personal voice secretary that understands Saudi dialect" },
+      result: { ar: "نسخة تجريبية تعمل على أندرويد", en: "A working beta on Android" },
+      text: { ar: "تطبيق جوال يعمل بالصوت. تضغط المايك وتتكلم بلهجتك: «زرت مؤسسة النخبة وقابلت سعد، وعندي موعد معهم الثلاثاء الجاي». يفهم التطبيق نوع الحدث، ويسأل عن الناقص مثل المكان والساعة، ويعرض الملخص أمامك، ولا يحفظ شيئًا إلا بعد موافقتك. بعدها يذكّرك قبل الموعد، ويعرض يومك وتقويمك وسجلك في مكان واحد. مبني بـ Flutter وGemini Live وSupabase.", en: "A voice-first mobile app. You tap the mic and speak in your own dialect: \"I visited Al-Nukhba and met Saad, and I have a meeting with them next Tuesday.\" The app works out the type of entry, asks for what is missing such as the place and time, shows you the summary, and saves nothing until you approve. Then it reminds you before the appointment and shows your day, calendar and log in one place. Built with Flutter, Gemini Live and Supabase." },
+      points: { ar: ["تسجيل بالصوت للزيارات والمواعيد والمهام والملاحظات، بأسئلة تناسب كل نوع", "لا يُحفظ شيء بلا موافقتك، وتعدّل أي خانة قبل الحفظ", "تذكير قبل كل موعد ومهمة، ويعمل بدون إنترنت", "وضع تركيز بجولات مؤقتة مرتبطة بمهامك، مع إحصاءات تقدّمك", "لا يُحفظ أي تسجيل صوتي، النص فقط، وتستطيع تصدير بياناتك كلها"], en: ["Voice entry for visits, appointments, tasks and notes, with questions that fit each type", "Nothing is saved without your approval, and you can edit any field first", "A reminder before every appointment and task, working offline too", "A focus mode with timed rounds linked to your tasks, plus progress stats", "No voice recording is stored, only the text, and you can export all your data"] },
+      steps: { ar: ["نسخة تجريبية على أندرويد", "النشر العام في السعودية، ثم آيفون والويب"], en: ["A beta on Android", "Public release in Saudi Arabia, then iPhone and web"] },
+      shots: [
+        { src: "assets/work/secretary-voice-assistant-app-1.webp", w: 1600, h: 960, fit: "contain", alt: { ar: "تطبيق سكرتير: شاشات اليوم والتقدّم ووضع التركيز", en: "Secretary app: the Today, Progress and Focus screens" } },
+        { src: "assets/work/secretary-voice-assistant-app-2.webp", w: 1600, h: 960, fit: "contain", alt: { ar: "تطبيق سكرتير: التقويم وسجل الزيارات (الأسماء مموّهة)", en: "Secretary app: the calendar and the visits log (names blurred)" } }
+      ] },
     { id: "dhimma", status: "dev",
       client: { ar: "منصة سحابية لتحصيل المستحقات", en: "A cloud platform for collecting receivables" },
       title: { ar: "ذِمّة: مستحقاتك الآجلة تحت المتابعة، لا في الذاكرة", en: "Dhimma: your receivables tracked, not left to memory" },
