@@ -35,12 +35,17 @@ Nuzm Smart Solutions is a company based in Qurtubah, Riyadh, Saudi Arabia, found
 A six-stage journey in three phases (Understand, Prove, Build & run), with a sign-off gate between phases: Intro meeting → Diagnosis and blueprint → Foundation and prototype → Test and refine → Build and launch → Support and growth. Every engagement is covered by a written agreement; options: Diagnosis (A study of your workflow and a written implementation plan that stays yours, even if you build it with someone else.); Defined-scope project (An agreement that sets out the scope, deliverables and acceptance criteria, with delivery in stages.); Support and development (Ongoing maintenance and improvements after launch, with priority response.)
 
 ## FAQ
+- **What does Nuzm Smart Solutions do?** Nuzm is a Riyadh company that studies how your team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate repetitive work.
+- **What is a digital employee?** An AI agent that answers your customers by chat or phone in their own dialect, books appointments, records requests in your system, and hands the conversation to the right staff member when needed. You can try it live in the "Try it live" section of this page.
 - **Who owns the system after handover?** You do: the code, the data and the accounts, as set out in the agreement.
 - **How do you handle our data?** We work with the minimum access the task needs, sign an NDA on request, and follow the Saudi Personal Data Protection Law.
 - **Do we need to replace our current systems?** Usually not. We start with what you use today and connect it, and only suggest replacing a tool for a clear reason we explain to you.
 - **How long does a project take?** It depends on the scope. We set the full timeline in the diagnosis plan and start with a prototype you can evaluate before the full build.
 - **What happens after handover?** Team training and documentation, a support period set in the agreement, then maintenance and development as you need them.
 - **Is there a written agreement?** Yes. Every project has an agreement setting scope, deliverables and acceptance criteria.
+- **Which sectors do you work with?** We have worked with a law office, an audit and accounting firm, a wood and carpentry company, and a dubbing and voice-over project. Our services suit any business whose work runs today across Excel files, WhatsApp and paper.
+- **Do you work with companies outside Riyadh?** Yes. Meetings and work are remote for any business in Saudi Arabia, and in person within Riyadh.
+- **How do we get started?** With a free 30-minute intro meeting, where we hear how your team works today and tell you whether automation fits your case. Book it from the form on this page or message us on WhatsApp, and we reply within one business day.
 
 ## Contact
 - WhatsApp: +966 56 351 2112 (https://wa.me/966563512112)

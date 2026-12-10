@@ -600,11 +600,11 @@ window.SITE = {
       points: { ar: ["ضريبة القيمة المضافة 15% تُحسب تلقائيًا في كل معاملة", "متابعة العقود ورقم توثيقها في ناجز، وتنبيه قبل انتهائها بـ30 و60 و90 يومًا", "إصدار الفواتير ومتابعة المحصّل والمتبقي لكل عميل", "تقارير قانونية ومالية تُصدَّر PDF وExcel، مع نسخ احتياطي", "اقتراح ذكي لوصف المعاملة، وواجهة بالعربية والإنجليزية"], en: ["15% VAT calculated automatically on every transaction", "Contract tracking with the Najiz documentation number, and alerts 30, 60 and 90 days before expiry", "Invoicing, with paid and outstanding amounts tracked per client", "Legal and financial reports exported to PDF and Excel, plus backups", "Smart suggestions for transaction descriptions, and an Arabic and English interface"] },
       private: true,
       shots: [
-        { src: "assets/work/law-1.webp", w: 1600, h: 901, alt: { ar: "لوحة التحكم", en: "Dashboard" } },
-        { src: "assets/work/law-2.webp", w: 1600, h: 862, alt: { ar: "سجل المعاملات مع الضريبة", en: "Transactions with VAT" } },
-        { src: "assets/work/law-3.webp", w: 1600, h: 894, alt: { ar: "إضافة معاملة واقتراح ذكي للوصف", en: "Adding a transaction, with a smart description" } },
-        { src: "assets/work/law-4.webp", w: 1600, h: 900, alt: { ar: "العقود: المدة والتجديد", en: "Contracts: term and renewal" } },
-        { src: "assets/work/law-5.webp", w: 1600, h: 878, alt: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" } }
+        { src: "assets/work/law-office-erp-system-1.webp", w: 1600, h: 901, alt: { ar: "لوحة التحكم", en: "Dashboard" } },
+        { src: "assets/work/law-office-erp-system-2.webp", w: 1600, h: 862, alt: { ar: "سجل المعاملات مع الضريبة", en: "Transactions with VAT" } },
+        { src: "assets/work/law-office-erp-system-3.webp", w: 1600, h: 894, alt: { ar: "إضافة معاملة واقتراح ذكي للوصف", en: "Adding a transaction, with a smart description" } },
+        { src: "assets/work/law-office-erp-system-4.webp", w: 1600, h: 900, alt: { ar: "العقود: المدة والتجديد", en: "Contracts: term and renewal" } },
+        { src: "assets/work/law-office-erp-system-5.webp", w: 1600, h: 878, alt: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" } }
       ] },
     { id: "mkya",
       client: { ar: "حيدر وعليان للمراجعة والاستشارات", en: "Haider & Alyan Audit and Consulting" },
@@ -613,12 +613,12 @@ window.SITE = {
       result: { ar: "حجز موعد في ثلاث خطوات، بالعربية والإنجليزية", en: "Booking in three steps, in Arabic and English" },
       text: { ar: "موقع يعرّف بخدمات المراجعة والزكاة والضرائب والاستشارات، ويقدّم الشريكين ومكتبي صنعاء وجدة. يختار العميل نوع الموعد وطريقته واليوم بالتاريخين الميلادي والهجري، فيصل طلبه إلى المكتب مباشرة ويُضاف الموعد إلى تقويمه.", en: "A website that presents the firm's audit, zakat, tax and advisory services, its two partners and its offices in Sana'a and Jeddah. Clients choose the meeting type, format and day, shown in both Gregorian and Hijri dates; the request goes straight to the office and the meeting can be added to their calendar." },
       shots: [
-        { src: "assets/work/mkya-1.webp", w: 1440, h: 866, alt: { ar: "الصفحة الرئيسية", en: "Home page" } },
-        { src: "assets/work/mkya-2.webp", w: 1440, h: 1060, alt: { ar: "الخدمات", en: "Services" } },
-        { src: "assets/work/mkya-3.webp", w: 1440, h: 880, alt: { ar: "حجز موعد بالتقويمين", en: "Booking with both calendars" } },
-        { src: "assets/work/mkya-4.webp", w: 1600, h: 900, alt: { ar: "على الجوال", en: "On mobile" } }
+        { src: "assets/work/accounting-firm-website-1.webp", w: 1440, h: 866, alt: { ar: "الصفحة الرئيسية", en: "Home page" } },
+        { src: "assets/work/accounting-firm-website-2.webp", w: 1440, h: 1060, alt: { ar: "الخدمات", en: "Services" } },
+        { src: "assets/work/accounting-firm-website-3.webp", w: 1440, h: 880, alt: { ar: "حجز موعد بالتقويمين", en: "Booking with both calendars" } },
+        { src: "assets/work/accounting-firm-website-4.webp", w: 1600, h: 900, alt: { ar: "على الجوال", en: "On mobile" } }
       ] },
-    { id: "mozn", img: "assets/work/mozn.webp",
+    { id: "mozn", img: "assets/work/accounting-management-system-mozn.webp",
       client: { ar: "مزن للمرطبات", en: "Mozn Beverages" },
       title: { ar: "نظام مزن المحاسبي والإداري", en: "Mozn accounting & management system" },
       result: { ar: "13 وحدة في نظام واحد", en: "13 modules in one system" },
@@ -631,12 +631,12 @@ window.SITE = {
       result: { ar: "من أسبوعين إلى نحو 4 أيام", en: "From two weeks to about 4 days" },
       text: { ar: "مشروع دبلجة بلغات متعددة بمراحل متداخلة. صُمم سير عمل مرحلي، وبُنيت لوحة لحظية تعرض حالة كل مقطع في كل لغة، فانخفضت مدة التسليم وقلّت مشكلات ما بعد التسليم بنحو 97%.", en: "A multilingual dubbing project with overlapping stages. We designed a stage-gate workflow and built a live dashboard showing each clip's status in every language, which cut delivery time and reduced post-delivery issues by about 97%." },
       shots: [
-        { src: "assets/work/dub-1.webp", w: 1440, h: 860, alt: { ar: "إحصائيات نظام الدبلجة", en: "Dubbing system statistics" } },
-        { src: "assets/work/dub-2.webp", w: 1440, h: 1351, alt: { ar: "اللوحة كاملة: الاعتمادات واللغات", en: "The full dashboard: approvals and languages" } },
-        { src: "assets/work/dub.webp", w: 710, h: 422, alt: { ar: "مسار المحتوى في مشروع الدبلجة", en: "Content pipeline for the dubbing project" } }
+        { src: "assets/work/ai-dubbing-project-dashboard-1.webp", w: 1440, h: 860, alt: { ar: "إحصائيات نظام الدبلجة", en: "Dubbing system statistics" } },
+        { src: "assets/work/ai-dubbing-project-dashboard-2.webp", w: 1440, h: 1351, alt: { ar: "اللوحة كاملة: الاعتمادات واللغات", en: "The full dashboard: approvals and languages" } },
+        { src: "assets/work/ai-dubbing-project-dashboard-3.webp", w: 710, h: 422, alt: { ar: "مسار المحتوى في مشروع الدبلجة", en: "Content pipeline for the dubbing project" } }
       ],
       link: { href: "https://dub-dashboard.up.railway.app/", label: "work_open_dash" } },
-    { id: "qumair", img: "assets/work/qumair.webp",
+    { id: "qumair", img: "assets/work/qumair-space-companion-app.webp",
       client: { ar: "نادي الذكاء الاصطناعي، الجامعة العربية المفتوحة", en: "AI Club, Arab Open University" },
       title: { ar: "قُمَير: رفيقك في عالم الفضاء", en: "Qumair: your companion in space" },
       result: { ar: "110 أسئلة وشخصيتان بصوتين", en: "110 questions, two characters, two voices" },
@@ -673,10 +673,10 @@ window.SITE = {
       steps: { ar: ["نظام يعمل على Google Sheets مع فريق الشركة", "منصة ويب خاصة بالشركة"], en: ["A working system on Google Sheets with the company team", "A dedicated web platform for the company"] },
       private: true,
       shots: [
-        { src: "assets/work/lambart-1.webp", w: 1600, h: 789, alt: { ar: "لوحة الإدارة", en: "Management dashboard" } },
-        { src: "assets/work/lambart-2.webp", w: 1600, h: 786, alt: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" } },
-        { src: "assets/work/lambart-3.webp", w: 1600, h: 790, alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" } },
-        { src: "assets/work/lambart-4.webp", w: 1524, h: 620, fit: "contain", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" } }
+        { src: "assets/work/carpentry-operations-dashboard-1.webp", w: 1600, h: 789, alt: { ar: "لوحة الإدارة", en: "Management dashboard" } },
+        { src: "assets/work/carpentry-operations-google-sheets-2.webp", w: 1600, h: 786, alt: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" } },
+        { src: "assets/work/carpentry-operations-payments-sheet-3.webp", w: 1600, h: 790, alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" } },
+        { src: "assets/work/carpentry-operations-drive-folder-4.webp", w: 1524, h: 620, fit: "contain", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" } }
       ] },
     { id: "secretary", status: "dev",
       client: { ar: "تطبيق جوال من تطوير نُظُم", en: "A mobile app built by Nuzm" },
@@ -696,7 +696,7 @@ window.SITE = {
       text: { ar: "منصة للمنشآت التي تبيع بالآجل، تتابع تحصيل مستحقاتها: تذكّر العميل في موعده، وتتابع وعوده بالسداد حتى يصل المبلغ.", en: "A platform that follows up on outstanding receivables for businesses that sell on credit: it reminds customers on time and tracks their payment promises until the money arrives." },
       points: { ar: ["تذكير آلي على واتساب في موعد الاستحقاق", "تسجيل وعود السداد ومتابعتها", "تصنيف ائتماني لكل عميل", "مطابقة مع النظام المحاسبي"], en: ["Automatic WhatsApp reminders on the due date", "Payment promises recorded and followed up", "A credit rating for each customer", "Reconciliation with the accounting system"] },
       steps: { ar: ["تجهيز نسخة الإطلاق", "فتح التجربة للمنشآت"], en: ["Preparing the launch version", "Opening trials to businesses"] },
-      shots: [{ src: "assets/work/dhimma.webp", w: 1234, h: 690, alt: { ar: "واجهة منصة ذِمّة", en: "The Dhimma platform" } }] },
+      shots: [{ src: "assets/work/receivables-collection-platform-dhimma.webp", w: 1234, h: 690, alt: { ar: "واجهة منصة ذِمّة", en: "The Dhimma platform" } }] },
     { id: "hr", status: "future",
       client: { ar: "منصة سحابية للمنشآت الصغيرة والمتوسطة", en: "A cloud platform for small and mid-sized businesses" },
       title: { ar: "منصة موارد بشرية متكاملة مع استشارات HR", en: "An integrated HR platform with HR consulting" },
@@ -766,6 +766,10 @@ window.SITE = {
   ],
 
   faq: [
+    { q: { ar: "ما الذي تقدمه نُظُم للحلول الذكية؟", en: "What does Nuzm Smart Solutions do?" },
+      a: { ar: "نُظُم شركة في الرياض تدرس طريقة عمل فريقكم ثم تبني النظام الذي يختصرها: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة الأعمال المتكررة.", en: "Nuzm is a Riyadh company that studies how your team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate repetitive work." } },
+    { q: { ar: "ما هو الموظف الرقمي؟", en: "What is a digital employee?" },
+      a: { ar: "وكيل ذكاء اصطناعي يرد على عملائكم بالكتابة أو بالاتصال وبلهجتهم، يحجز المواعيد ويسجّل الطلبات في نظامكم، ويحوّل المحادثة إلى الموظف المختص عند الحاجة. يمكنكم تجربته مباشرة في قسم «جرّب بنفسك» في هذه الصفحة.", en: "An AI agent that answers your customers by chat or phone in their own dialect, books appointments, records requests in your system, and hands the conversation to the right staff member when needed. You can try it live in the \"Try it live\" section of this page." } },
     { q: { ar: "لمن تكون ملكية النظام بعد التسليم؟", en: "Who owns the system after handover?" },
       a: { ar: "لكم: الكود والبيانات والحسابات، وفق ما تنص عليه الاتفاقية.", en: "You do: the code, the data and the accounts, as set out in the agreement." } },
     { q: { ar: "كيف تتعاملون مع بياناتنا؟", en: "How do you handle our data?" },
@@ -777,6 +781,12 @@ window.SITE = {
     { q: { ar: "ماذا يحدث بعد التسليم؟", en: "What happens after handover?" },
       a: { ar: "تدريب الفريق وتوثيق النظام، وفترة دعم تحددها الاتفاقية، ثم صيانة وتطوير حسب احتياجكم.", en: "Team training and documentation, a support period set in the agreement, then maintenance and development as you need them." } },
     { q: { ar: "هل يكون التعاون باتفاقية مكتوبة؟", en: "Is there a written agreement?" },
-      a: { ar: "نعم. كل مشروع باتفاقية تحدد النطاق والمخرجات ومعايير القبول.", en: "Yes. Every project has an agreement setting scope, deliverables and acceptance criteria." } }
+      a: { ar: "نعم. كل مشروع باتفاقية تحدد النطاق والمخرجات ومعايير القبول.", en: "Yes. Every project has an agreement setting scope, deliverables and acceptance criteria." } },
+    { q: { ar: "ما القطاعات التي تعملون معها؟", en: "Which sectors do you work with?" },
+      a: { ar: "عملنا مع مكتب محاماة، ومكتب مراجعة ومحاسبة، وشركة أخشاب ونجارة، ومشروع دبلجة وتعليق صوتي. وتناسب خدماتنا أي منشأة يدور عملها اليوم بين ملفات Excel والواتساب والورق.", en: "We have worked with a law office, an audit and accounting firm, a wood and carpentry company, and a dubbing and voice-over project. Our services suit any business whose work runs today across Excel files, WhatsApp and paper." } },
+    { q: { ar: "هل تعملون مع شركات خارج الرياض؟", en: "Do you work with companies outside Riyadh?" },
+      a: { ar: "نعم. الاجتماعات والعمل عن بعد لأي منشأة داخل المملكة، وحضوريًا داخل الرياض.", en: "Yes. Meetings and work are remote for any business in Saudi Arabia, and in person within Riyadh." } },
+    { q: { ar: "كيف نبدأ معكم؟", en: "How do we get started?" },
+      a: { ar: "باجتماع تعريفي مدته 30 دقيقة مجانًا، نسمع فيه كيف يعمل فريقكم اليوم ونخبركم إن كانت الأتمتة مناسبة لحالتكم. احجزوه من نموذج الحجز في هذه الصفحة أو راسلونا على واتساب، ونرد خلال يوم عمل.", en: "With a free 30-minute intro meeting, where we hear how your team works today and tell you whether automation fits your case. Book it from the form on this page or message us on WhatsApp, and we reply within one business day." } }
   ]
 };
