@@ -97,7 +97,7 @@ window.SITE = {
       svc_more: "شاهد مثالًا توضيحيًا",
 
       work_title: "أعمال سابقة",
-      work_lead: "أنظمة ومواقع بنيناها لجهات حقيقية، بنتائج قابلة للقياس.",
+      work_lead: "أنظمة ومواقع بنيناها لجهات حقيقية، ومنتجات من تطويرنا.",
       work_open: "افتح النظام",
       work_try: "جرّبه",
       work_listen: "استمع إلى عينات من إنتاجه",
@@ -326,7 +326,7 @@ window.SITE = {
       svc_more: "See an illustrative example",
 
       work_title: "Past work",
-      work_lead: "Systems and websites we built for real organizations, with measurable results.",
+      work_lead: "Systems and websites we built for real organizations, and products of our own.",
       work_open: "Open the system",
       work_try: "Try it",
       work_listen: "Listen to samples it produced",
@@ -606,6 +606,20 @@ window.SITE = {
         { src: "assets/work/law-office-erp-system-4.webp", w: 1600, h: 900, alt: { ar: "العقود: المدة والتجديد", en: "Contracts: term and renewal" } },
         { src: "assets/work/law-office-erp-system-5.webp", w: 1600, h: 878, alt: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" } }
       ] },
+    { id: "ghalla", feature: true,
+      client: { ar: "منتج من تطوير نُظُم", en: "A product built by Nuzm" },
+      title: { ar: "غلّة: نظام لإدارة العقار والأملاك", en: "Ghalla: a property management system" },
+      result: { ar: "نسخة مفتوحة للتجربة، ونطوّرها حسب حاجة كل مكتب", en: "An open demo, tailored to each office's needs" },
+      text: { ar: "نظام يجمع عمل مكتب العقار في مكان واحد: العقارات والملّاك والمستأجرين وعقود الإيجار والدفعات والصيانة والمحاسبة، بصلاحيات للمدير والموظف وصفحة خاصة للمالك. جرّبه ببيانات وهمية، ثم نخصّصه على طريقة عمل مكتبكم.", en: "A system that brings a property office's work into one place: properties, owners, tenants, leases, payments, maintenance and accounting, with separate access for the manager and staff and a page for each owner. Try it with demo data, then we tailor it to the way your office works." },
+      points: { ar: ["رادار التأخر: من يُحتمل أن يتأخر في دفعته القادمة، ولماذا", "رسالة مقترحة لكل مستأجر حسب حالته، تراجعها وترسلها بنفسك", "إيصال التحويل يقرؤه البرنامج، ولا يُخصم شيء قبل اعتمادك", "محاسبة بميزان مراجعة ومطابقة للأرقام، وملف Excel للمحاسب", "صفحة للمالك من جواله: رصيده وكشوفه وموافقته على المصروفات الكبيرة"], en: ["Late-payment radar: who is likely to miss the next payment, and why", "A suggested message for each tenant based on their status, which you review and send yourself", "The system reads transfer receipts, and nothing is deducted until you approve", "Accounting with a trial balance and reconciliation checks, plus an Excel file for the accountant", "A mobile page for property owners: balance, statements and approval of large expenses"] },
+      shots: [
+        { src: "assets/work/ghalla-property-management-system-1.webp", w: 1264, h: 800, alt: { ar: "لوحة التحكم (بيانات تجريبية)", en: "Dashboard (demo data)" } },
+        { src: "assets/work/ghalla-property-management-system-2.webp", w: 1264, h: 800, alt: { ar: "رادار التأخر: من قد يتأخر ولماذا", en: "Late-payment radar: who may be late, and why" } },
+        { src: "assets/work/ghalla-property-management-system-3.webp", w: 1264, h: 800, alt: { ar: "رسائل اليوم المقترحة للمستأجرين", en: "Today's suggested tenant messages" } },
+        { src: "assets/work/ghalla-property-management-system-4.webp", w: 1264, h: 800, alt: { ar: "إيصالات التحويل بانتظار الاعتماد", en: "Transfer receipts awaiting approval" } },
+        { src: "assets/work/ghalla-property-management-system-5.webp", w: 1264, h: 800, fit: "contain", alt: { ar: "صفحة المالك على الجوال", en: "The owner's page on mobile" } }
+      ],
+      link: { href: "https://ghalla-demo.vercel.app/", label: "work_try" } },
     { id: "mkya",
       client: { ar: "حيدر وعليان للمراجعة والاستشارات", en: "Haider & Alyan Audit and Consulting" },
       about: { ar: "محاسبون قانونيون بمكتبين في صنعاء وجدة، وخبرة تتجاوز 20 عامًا.", en: "Certified public accountants with offices in Sana'a and Jeddah, and over 20 years of experience." },
