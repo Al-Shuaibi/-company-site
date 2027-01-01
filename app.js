@@ -109,9 +109,22 @@
     system: '<rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M3.5 9h17M9 9v11"/>',
     dash: '<path d="M4 19.5h16"/><path d="M7 16v-4M11.5 16V7.5M16 16v-6"/>',
     agent: '<rect x="5" y="7.5" width="14" height="11" rx="3.5"/><path d="M12 4v3.5M9.5 12.5h.01M14.5 12.5h.01M9.5 15.5h5"/>',
-    flow: '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2 10.8 16M15.7 8.2 13.2 16M8.5 7h7"/>'
+    flow: '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2 10.8 16M15.7 8.2 13.2 16M8.5 7h7"/>',
+    study: '<path d="M6 3.5h9l3.5 3.5v13.5H6z"/><path d="M14.5 3.5V8h4M9 12h6.5M9 16h4"/>'
   };
   var I_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+  // A redacted study outline: generic part names only, the content is never published.
+  function studySheet() {
+    var v = ((S.visuals && S.visuals[LANG]) || {}).study;
+    if (!v) return "";
+    var widths = [82, 64, 91, 57, 73, 88, 69, 49, 78, 86, 60, 71];
+    return '<div class="sheet"><p class="sheet-top"><b>' + esc(v.title) + '</b><span class="sheet-stamp">' + esc(v.stamp) + "</span></p>" +
+      '<ol class="sheet-rows">' + v.rows.map(function (r, i) {
+        return '<li><span class="sheet-n" aria-hidden="true">' + (i < 9 ? "0" : "") + (i + 1) + "</span><span>" + esc(r) + '</span><i aria-hidden="true" style="width:' + widths[i % widths.length] + '%"></i></li>';
+      }).join("") + "</ol>" +
+      '<dl class="sheet-foot">' + v.foot.map(function (f) { return '<div><dt>' + esc(f[1]) + '</dt><dd dir="ltr">' + esc(f[0]) + "</dd></div>"; }).join("") + "</dl>" +
+      '<p class="sheet-hidden">' + esc(v.hidden) + "</p></div>";
+  }
   function renderServices() {
     $("#svc").innerHTML = S.services.map(function (s, i) {
       return '<article class="svc-card" id="svc-' + s.id + '"><div class="svc-top"><span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24">' + (SVC_ICONS[s.visual] || "") + '</svg></span><span class="svc-n" aria-hidden="true">0' + (i + 1) + "</span></div>" +
@@ -143,6 +156,7 @@
   function svcVisual(kind, title) {
     var V = (S.visuals && S.visuals[LANG]) || {}, v = V[kind] || {}, body = "";
     function li(arr, fn) { return (arr || []).map(fn).join(""); }
+    if (kind === "study") return studySheet();
     if (kind === "system") {
       body = '<div class="mk-sys"><ul class="mk-side">' + li(v.menu, function (m, i) { return '<li class="' + (i === 2 ? "on" : "") + '">' + esc(m) + "</li>"; }) + "</ul>" +
         '<div class="mk-main"><p class="mk-h">' + esc(v.head) + '</p><div class="mk-table"><div class="mk-tr mk-th">' + li(v.cols, function (c) { return "<span>" + esc(c) + "</span>"; }) + "</div>" +
@@ -287,10 +301,16 @@
 
   function renderWork() {
     $("#work-list").innerHTML = S.work.map(function (w) {
-      var link = w.link ? '<a class="case-link" href="' + esc(w.link.href) + '" target="_blank" rel="noopener">' + esc(t(w.link.label)) + "</a>" : "";
+      var out = w.link && w.link.href.charAt(0) !== "#" ? ' target="_blank" rel="noopener"' : "";
+      var link = w.link ? '<a class="case-link" href="' + esc(w.link.href) + '"' + out + ">" + esc(t(w.link.label)) + "</a>" : "";
       if (w.audio) {
         return '<article class="case case-audio" id="case-' + w.id + '"><div class="case-listen"><p class="case-listen-h">' + esc(t("work_listen")) + "</p>" + playersHTML(w) + "</div>" +
           '<div class="case-copy">' + caseHead(w) + '<p class="case-text">' + esc(L(w.text)) + "</p>" + link + "</div></article>";
+      }
+      if (w.sheet) {
+        return '<article class="case case-feature" id="case-' + w.id + '">' + studySheet() +
+          '<div class="case-copy">' + caseHead(w) + '<p class="case-text">' + esc(L(w.text)) + "</p>" + pointsHTML(w) +
+          '<p class="case-private">' + esc(L(w.note)) + "</p>" + link + "</div></article>";
       }
       if (w.feature) {
         return '<article class="case case-feature" id="case-' + w.id + '">' + galleryHTML(w, "case-gal", true) +
