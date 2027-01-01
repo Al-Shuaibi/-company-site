@@ -92,14 +92,15 @@ window.SITE = {
       sit_after: "بعد النظام",
 
       svc_title: "الخدمات",
-      svc_lead: "أربع خدمات، تبدأ كلٌّ منها من عملكم الفعلي لا من برنامج جاهز.",
+      svc_lead: "خمس خدمات، تبدأ كلٌّ منها من واقعكم الفعلي لا من قالب جاهز.",
       svc_deliver: "ما تستلمونه",
       svc_more: "شاهد مثالًا توضيحيًا",
 
       work_title: "أعمال سابقة",
-      work_lead: "أنظمة ومواقع بنيناها لجهات حقيقية، ومنتجات من تطويرنا.",
+      work_lead: "أنظمة ومواقع واستشارات نفّذناها لعملاء حقيقيين، ومنتجات من تطويرنا.",
       work_open: "افتح النظام",
       work_try: "جرّبه",
+      work_consult: "احجز جلسة استشارية",
       work_listen: "استمع إلى عينات من إنتاجه",
       play: "تشغيل",
       pause: "إيقاف مؤقت",
@@ -114,9 +115,9 @@ window.SITE = {
       build_title: "قيد التطوير الآن",
       build_lead: "مشاريع نبنيها أو ندرسها حاليًا على مراحل، بالطريقة نفسها التي نعمل بها مع كل عميل.",
       build_tag: "قيد التطوير",
-      build_tag_study: "مشروع مستقبلي",
-      build_future: "مشاريع مستقبلية",
-      build_future_lead: "نعمل حاليًا على دراستها وتصميمها.",
+      build_tag_study: "تخطيط ودراسة",
+      build_future: "في مرحلة التخطيط والدراسة",
+      build_future_lead: "ندرس ونخطط قبل أن نبني.",
       build_now: "الآن",
       build_next: "التالي",
 
@@ -257,7 +258,7 @@ window.SITE = {
       direct_city: "المقر",
 
       foot_rights: "جميع الحقوق محفوظة.",
-      foot_desc: "أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي، وربط الأنظمة. نبنيها على طريقة عمل شركتكم.",
+      foot_desc: "أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي، وربط الأنظمة، واستشارات ودراسات جدوى.",
       foot_sections: "الأقسام",
       foot_contact: "تواصل",
       foot_services: "الخدمات",
@@ -272,7 +273,7 @@ window.SITE = {
       ck_reject: "لا، شكرًا",
       ask_title: "اسأل الذكاء الاصطناعي عنّا",
       ask_q: "عرّفني على شركة نُظُم للحلول الذكية في الرياض (nuzm-ai.vercel.app): ما خدماتها، وما أعمالها السابقة؟",
-      meta_desc: "نُظُم للحلول الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل.",
+      meta_desc: "نُظُم للحلول الذكية في الرياض: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة سير العمل، واستشارات ودراسات جدوى.",
       og_desc: "ندرس طريقة عملكم، ثم نبني النظام الذي يختصرها. جرّبوا الموظف الرقمي بأنفسكم.",
 
       wa_hello: "السلام عليكم، أرغب في الاستفسار عن خدماتكم.",
@@ -321,14 +322,15 @@ window.SITE = {
       sit_after: "With the system",
 
       svc_title: "Services",
-      svc_lead: "Four services, each starting from how you actually work rather than from an off-the-shelf product.",
+      svc_lead: "Five services, each starting from your actual situation rather than from a ready-made template.",
       svc_deliver: "What you receive",
       svc_more: "See an illustrative example",
 
       work_title: "Past work",
-      work_lead: "Systems and websites we built for real organizations, and products of our own.",
+      work_lead: "Systems, websites and consultations delivered for real clients, and products of our own.",
       work_open: "Open the system",
       work_try: "Try it",
+      work_consult: "Book a consulting session",
       work_listen: "Listen to samples it produced",
       play: "Play",
       pause: "Pause",
@@ -343,9 +345,9 @@ window.SITE = {
       build_title: "In development now",
       build_lead: "Projects we are building or studying right now, in stages, the same way we work with every client.",
       build_tag: "In development",
-      build_tag_study: "Future project",
-      build_future: "Future projects",
-      build_future_lead: "We are currently studying and designing them.",
+      build_tag_study: "Planning and study",
+      build_future: "In planning and study",
+      build_future_lead: "We study and plan before we build.",
       build_now: "Now",
       build_next: "Next",
 
@@ -486,7 +488,7 @@ window.SITE = {
       direct_city: "Based in",
 
       foot_rights: "All rights reserved.",
-      foot_desc: "Internal management systems, live dashboards, AI agents and system integration, built around how your company works.",
+      foot_desc: "Internal management systems, live dashboards, AI agents, system integration, consulting and feasibility studies.",
       foot_sections: "Sections",
       foot_contact: "Contact",
       foot_services: "Services",
@@ -501,7 +503,7 @@ window.SITE = {
       ck_reject: "No, thanks",
       ask_title: "Ask AI about us",
       ask_q: "Tell me about Nuzm Smart Solutions in Riyadh (nuzm-ai.vercel.app): what services does it offer, and what has it built?",
-      meta_desc: "Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration and workflow automation.",
+      meta_desc: "Nuzm Smart Solutions in Riyadh: internal management systems, live dashboards, AI agents and a digital employee that answers customers, plus system integration, workflow automation and feasibility studies.",
       og_desc: "We study how your team works, then build the system that streamlines it. Try the digital employee yourself.",
 
       wa_hello: "Hello, I would like to ask about your services.",
@@ -554,12 +556,18 @@ window.SITE = {
       title: { ar: "ربط الأنظمة وأتمتة سير العمل", en: "System integration and workflow automation" },
       desc: { ar: "نربط أدواتكم الحالية بعضها ببعض عبر واجهات API، فتنتقل البيانات تلقائيًا بين الأنظمة بدل إدخالها مرتين.", en: "We connect your existing tools through APIs, so data moves between systems on its own instead of being entered twice." },
       deliver: { ar: ["خريطة سير العمل الحالي والمستهدف", "ربط وأتمتة بين الأدوات", "توثيق يسهّل الصيانة لاحقًا"], en: ["A map of the current and target workflow", "Integration and automation between tools", "Documentation that makes future maintenance easy"] },
-      quote: { ar: "«تُدخل البيانات مرة واحدة، فتصل إلى كل مكان.»", en: "“Enter the data once, and it reaches everywhere.”" } }
+      quote: { ar: "«تُدخل البيانات مرة واحدة، فتصل إلى كل مكان.»", en: "“Enter the data once, and it reaches everywhere.”" } },
+    { id: "consulting", visual: "study",
+      title: { ar: "الاستشارات ودراسات الجدوى", en: "Consulting and feasibility studies" },
+      desc: { ar: "جلسات استشارية لصاحب المشروع قبل أن يدفع في البناء: هل الفكرة تستحق، ومن سيشتريها، وكيف تكبر، ومن أين تبدأ. وما تشاركونه معنا يبقى سريًا.", en: "Consulting sessions before you spend on building: whether the idea is worth it, who will buy it, how it can grow and where to start. What you share stays confidential." },
+      deliver: { ar: ["دراسة جدوى: السوق والمنافسة واللوائح والأرقام والمخاطر", "حصر العملاء المحتملين وخطة كسب أول 10 عملاء", "اختيار الاسم وبناء الهوية", "نموذج لشكل المنتج وطريقة بنائه", "مصادر الدخل وسبل التوسع والنجاح"], en: ["A feasibility study: market, competition, regulation, numbers and risks", "A census of prospective customers and a plan to win the first 10", "Choosing the name and building the identity", "A prototype of the product and how to build it", "Revenue streams and paths to growth"] },
+      quote: { ar: "«تعرف قبل أن تدفع: تبني، أو تعدّل، أو تتوقف.»", en: "“Know before you spend: build, adjust or stop.”" } }
   ],
 
   // نصوص الرسوم التوضيحية في قسم الخدمات (أمثلة شكلية، وليست بيانات عملاء)
   visuals: {
     ar: {
+      study: {"title": "دراسة جدوى وخطة إطلاق", "stamp": "سري", "rows": ["الحكم والتوصية", "السوق والطلب", "حصر العملاء المحتملين", "المنافسة", "اللوائح والتراخيص", "الجدوى المالية", "مصادر الدخل", "الاسم والهوية", "نموذج التطبيق", "طريقة البناء والتكاليف", "المخاطر", "أول العملاء والتوسع"], "foot": [["+40", "صفحة"], ["+30", "مصدر دخل"], ["12", "قسمًا رئيسيًا"]], "hidden": "المحتوى محجوب"},
       system: { title: "نظام الإدارة", menu: ["لوحة التحكم", "العملاء", "المبيعات", "المخزون", "الموظفون"], head: "طلبات اليوم",
         cols: ["الطلب", "العميل", "الحالة"],
         rows: [["#1042", "مؤسسة الندى", "new"], ["#1041", "شركة الأفق", "prog"], ["#1040", "متجر ورد", "prog"], ["#1039", "مكتب الرواد", "done"]],
@@ -574,6 +582,7 @@ window.SITE = {
         log: [["طلب جديد من المتجر", "أُضيف إلى المحاسبة", "10:42"], ["رسالة عميل على واتساب", "سُجّلت في الجدول", "10:45"], ["فاتورة مدفوعة", "حُدّثت حالة الطلب", "10:51"]] }
     },
     en: {
+      study: {"title": "Feasibility study and launch plan", "stamp": "Confidential", "rows": ["Verdict and recommendation", "Market and demand", "Prospective customers", "Competition", "Regulation", "Financial feasibility", "Revenue streams", "Name and identity", "App prototype", "Build approach and costs", "Risks", "First customers and growth"], "foot": [["40+", "pages"], ["30+", "revenue streams"], ["12", "main parts"]], "hidden": "Content withheld"},
       system: { title: "Management system", menu: ["Dashboard", "Customers", "Sales", "Inventory", "Staff"], head: "Today's orders",
         cols: ["Order", "Customer", "Status"],
         rows: [["#1042", "Al-Nada Est.", "new"], ["#1041", "Horizon Co.", "prog"], ["#1040", "Ward Store", "prog"], ["#1039", "Pioneers Office", "done"]],
@@ -606,20 +615,19 @@ window.SITE = {
         { src: "assets/work/law-office-erp-system-4.webp", w: 1600, h: 900, alt: { ar: "العقود: المدة والتجديد", en: "Contracts: term and renewal" } },
         { src: "assets/work/law-office-erp-system-5.webp", w: 1600, h: 878, alt: { ar: "التقارير القانونية والتحليلات", en: "Legal reports and analytics" } }
       ] },
-    { id: "ghalla", feature: true,
-      client: { ar: "منتج من تطوير نُظُم", en: "A product built by Nuzm" },
-      title: { ar: "غلّة: نظام لإدارة العقار والأملاك", en: "Ghalla: a property management system" },
-      result: { ar: "نسخة مفتوحة للتجربة، ونطوّرها حسب حاجة كل مكتب", en: "An open demo, tailored to each office's needs" },
-      text: { ar: "نظام يجمع عمل مكتب العقار في مكان واحد: العقارات والملّاك والمستأجرين وعقود الإيجار والدفعات والصيانة والمحاسبة، بصلاحيات للمدير والموظف وصفحة خاصة للمالك. جرّبه ببيانات وهمية، ثم نخصّصه على طريقة عمل مكتبكم.", en: "A system that brings a property office's work into one place: properties, owners, tenants, leases, payments, maintenance and accounting, with separate access for the manager and staff and a page for each owner. Try it with demo data, then we tailor it to the way your office works." },
-      points: { ar: ["رادار التأخر: من يُحتمل أن يتأخر في دفعته القادمة، ولماذا", "رسالة مقترحة لكل مستأجر حسب حالته، تراجعها وترسلها بنفسك", "إيصال التحويل يقرؤه البرنامج، ولا يُخصم شيء قبل اعتمادك", "محاسبة بميزان مراجعة ومطابقة للأرقام، وملف Excel للمحاسب", "صفحة للمالك من جواله: رصيده وكشوفه وموافقته على المصروفات الكبيرة"], en: ["Late-payment radar: who is likely to miss the next payment, and why", "A suggested message for each tenant based on their status, which you review and send yourself", "The system reads transfer receipts, and nothing is deducted until you approve", "Accounting with a trial balance and reconciliation checks, plus an Excel file for the accountant", "A mobile page for property owners: balance, statements and approval of large expenses"] },
+    { id: "ops", feature: true,
+      client: { ar: "لمبارت للأخشاب والنجارة", en: "Lambart, wood and carpentry" },
+      title: { ar: "نظام تشغيل متكامل: من رفع المقاسات حتى التسليم والتحصيل", en: "An end-to-end operations system: from site measurements to handover and collection" },
+      result: { ar: "لوحة إدارة لحظية، وكل موظف يستلم مهامه في حسابه", en: "A live management dashboard, and every employee gets their tasks in their own account" },
+      text: { ar: "النظام مبني على Google Sheets، ولوحة الإدارة مربوطة به وتقرأ بياناته تلقائيًا. كل قسم يعمل في مرحلته، والنظام يفتح الخطوة التالية بنفسه: إصدار المقاسات يفتح التسعيرة، وإرسال العرض يفتح التفاوض، والاتفاق يفتح التنفيذ وجدول الدفعات. ثم يرسل المشاريع وحالاتها إلى حسابات الموظفين، فيستلم كل موظف ما يخص مهمته.", en: "The system runs on Google Sheets, and the management dashboard is connected to it and reads its data automatically. Each department works in its own stage, and the system opens the next step by itself: issued measurements open a quote, a sent quote opens negotiation, and an agreement opens execution and the payment schedule. It then sends projects and their statuses to employees' accounts, so each employee receives what belongs to their role." },
+      points: { ar: ["لوحة إدارة تعرض الإنجاز مقابل الجدول، والتحصيل، وما يحتاج انتباهك", "إرسال المشاريع والحالات إلى حساب كل موظف حسب مهمته", "مجلد على Google Drive لكل مشروع بثمانية أقسام يُنشأ تلقائيًا", "تنبيهات آلية للتأخير والدفعات المستحقة، وسجل لكل تغيير"], en: ["A management dashboard showing progress against schedule, collection and what needs attention", "Projects and statuses sent to each employee's account according to their role", "A Google Drive folder with eight sections created automatically for every project", "Automatic alerts for delays and due payments, and a log of every change"] },
+      private: true,
       shots: [
-        { src: "assets/work/ghalla-property-management-system-1.webp", w: 1264, h: 800, alt: { ar: "لوحة التحكم (بيانات تجريبية)", en: "Dashboard (demo data)" } },
-        { src: "assets/work/ghalla-property-management-system-2.webp", w: 1264, h: 800, alt: { ar: "رادار التأخر: من قد يتأخر ولماذا", en: "Late-payment radar: who may be late, and why" } },
-        { src: "assets/work/ghalla-property-management-system-3.webp", w: 1264, h: 800, alt: { ar: "رسائل اليوم المقترحة للمستأجرين", en: "Today's suggested tenant messages" } },
-        { src: "assets/work/ghalla-property-management-system-4.webp", w: 1264, h: 800, alt: { ar: "إيصالات التحويل بانتظار الاعتماد", en: "Transfer receipts awaiting approval" } },
-        { src: "assets/work/ghalla-property-management-system-5.webp", w: 1264, h: 800, fit: "contain", alt: { ar: "صفحة المالك على الجوال", en: "The owner's page on mobile" } }
-      ],
-      link: { href: "https://ghalla-demo.vercel.app/", label: "work_try" } },
+        { src: "assets/work/carpentry-operations-dashboard-1.webp", w: 1600, h: 789, alt: { ar: "لوحة الإدارة", en: "Management dashboard" } },
+        { src: "assets/work/carpentry-operations-google-sheets-2.webp", w: 1600, h: 786, alt: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" } },
+        { src: "assets/work/carpentry-operations-payments-sheet-3.webp", w: 1600, h: 790, alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" } },
+        { src: "assets/work/carpentry-operations-drive-folder-4.webp", w: 1524, h: 620, fit: "contain", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" } }
+      ] },
     { id: "mkya",
       client: { ar: "حيدر وعليان للمراجعة والاستشارات", en: "Haider & Alyan Audit and Consulting" },
       about: { ar: "محاسبون قانونيون بمكتبين في صنعاء وجدة، وخبرة تتجاوز 20 عامًا.", en: "Certified public accountants with offices in Sana'a and Jeddah, and over 20 years of experience." },
@@ -639,6 +647,20 @@ window.SITE = {
       text: { ar: "شركة ناشئة احتاجت إلى ضبط مبيعاتها ومشترياتها ومخزونها وموظفيها منذ اليوم الأول. يجمع النظام ذلك كله في لوحة واحدة تعرض صافي الربح والمستحقات، وينبّه عند وصول أي منتج إلى حده الأدنى.", en: "A start-up needed control over its sales, purchasing, inventory and staff from day one. The system brings it all into one dashboard showing net profit and receivables, and alerts the team when any product reaches its minimum stock level." },
       alt: { ar: "لوحة تحكم نظام مزن", en: "Mozn system dashboard" },
       link: { href: "https://mozn-system.vercel.app/dashboard", label: "work_open" } },
+    { id: "ghalla", feature: true,
+      client: { ar: "منتج من تطوير نُظُم", en: "A product built by Nuzm" },
+      title: { ar: "غلّة: نظام لإدارة العقار والأملاك", en: "Ghalla: a property management system" },
+      result: { ar: "نسخة مفتوحة للتجربة، ونطوّرها حسب حاجة كل مكتب", en: "An open demo, tailored to each office's needs" },
+      text: { ar: "نظام يجمع عمل مكتب العقار في مكان واحد: العقارات والملّاك والمستأجرين وعقود الإيجار والدفعات والصيانة والمحاسبة، بصلاحيات للمدير والموظف وصفحة خاصة للمالك. جرّبه ببيانات وهمية، ثم نخصّصه على طريقة عمل مكتبكم.", en: "A system that brings a property office's work into one place: properties, owners, tenants, leases, payments, maintenance and accounting, with separate access for the manager and staff and a page for each owner. Try it with demo data, then we tailor it to the way your office works." },
+      points: { ar: ["رادار التأخر: من يُحتمل أن يتأخر في دفعته القادمة، ولماذا", "رسالة مقترحة لكل مستأجر حسب حالته، تراجعها وترسلها بنفسك", "إيصال التحويل يقرؤه البرنامج، ولا يُخصم شيء قبل اعتمادك", "محاسبة بميزان مراجعة ومطابقة للأرقام، وملف Excel للمحاسب", "صفحة للمالك من جواله: رصيده وكشوفه وموافقته على المصروفات الكبيرة"], en: ["Late-payment radar: who is likely to miss the next payment, and why", "A suggested message for each tenant based on their status, which you review and send yourself", "The system reads transfer receipts, and nothing is deducted until you approve", "Accounting with a trial balance and reconciliation checks, plus an Excel file for the accountant", "A mobile page for property owners: balance, statements and approval of large expenses"] },
+      shots: [
+        { src: "assets/work/ghalla-property-management-system-1.webp", w: 1264, h: 800, alt: { ar: "لوحة التحكم (بيانات تجريبية)", en: "Dashboard (demo data)" } },
+        { src: "assets/work/ghalla-property-management-system-2.webp", w: 1264, h: 800, alt: { ar: "رادار التأخر: من قد يتأخر ولماذا", en: "Late-payment radar: who may be late, and why" } },
+        { src: "assets/work/ghalla-property-management-system-3.webp", w: 1264, h: 800, alt: { ar: "رسائل اليوم المقترحة للمستأجرين", en: "Today's suggested tenant messages" } },
+        { src: "assets/work/ghalla-property-management-system-4.webp", w: 1264, h: 800, alt: { ar: "إيصالات التحويل بانتظار الاعتماد", en: "Transfer receipts awaiting approval" } },
+        { src: "assets/work/ghalla-property-management-system-5.webp", w: 1264, h: 800, fit: "contain", alt: { ar: "صفحة المالك على الجوال", en: "The owner's page on mobile" } }
+      ],
+      link: { href: "https://ghalla-demo.vercel.app/", label: "work_try" } },
     { id: "dub",
       client: { ar: "رواد التراجم", en: "Rowwad Translation" },
       title: { ar: "لوحة متابعة مشروع الدبلجة", en: "Dubbing project dashboard" },
@@ -657,6 +679,14 @@ window.SITE = {
       text: { ar: "مساعد تعليمي بشخصية ثلاثية الأبعاد يحاور الطلاب والزوار بالصوت والكتابة عن الفضاء وإنجازات المملكة فيه، مع مساعد صوتي مباشر لكل قسم.", en: "A learning companion with a 3D character that talks with students and visitors, by voice or text, about space and Saudi Arabia's achievements in it, with a live voice assistant for each section." },
       alt: { ar: "واجهة قُمَير", en: "Qumair home screen" },
       link: { href: "https://al-shuaibi.github.io/qumair/", label: "work_try" } },
+    { id: "consult", feature: true, sheet: "study",
+      client: { ar: "استشارة خاصة، وتفاصيل المشروع محجوبة", en: "A private consultation, with the project's details withheld" },
+      title: { ar: "استشارة متكاملة لإطلاق تطبيق: من الفكرة إلى خطة التنفيذ", en: "A full consultation for an app launch: from idea to execution plan" },
+      result: { ar: "دراسة جدوى من أكثر من 40 صفحة، ونموذج تفاعلي للتطبيق", en: "A feasibility study of 40+ pages and an interactive app prototype" },
+      text: { ar: "رافقنا صاحب المشروع من الفكرة حتى صار بين يديه ما يقرر به ويبدأ التنفيذ: درسنا الجدوى، وحصرنا العملاء المحتملين، وبنينا الاسم والهوية، وصممنا شكل التطبيق، ووضعنا طريقة بنائه وإطلاقه.", en: "We took the project owner from an idea to what is needed to decide and start: we studied feasibility, counted the prospective customers, built the name and identity, designed how the app looks, and set out how to build and launch it." },
+      points: { ar: ["دراسة جدوى كاملة، لكل قسم فيها تحليله وأرقامه", "حصر العملاء المحتملين في مدينة الرياض", "اختيار الاسم وبناء الهوية", "نموذج تفاعلي لشكل التطبيق", "تحديد أكثر من 30 مصدر دخل، بمن يدفع ومتى يبدأ", "طريقة البناء التقنية وتكاليفها", "خطة التنفيذ وكسب أول 10 عملاء، ومسارات التوسع"], en: ["A complete feasibility study, each part with its analysis and numbers", "A census of prospective customers in Riyadh", "Choosing the name and building the identity", "An interactive prototype of the app", "30+ revenue streams mapped by who pays and when each starts", "The technical build approach and its costs", "An execution plan to win the first 10 customers, and paths to growth"] },
+      note: { ar: "اسم المشروع وفكرته وقطاعه وأرقامه لا تُنشر. سرية العميل جزء من الخدمة.", en: "The project's name, idea, sector and figures are not published. Client confidentiality is part of the service." },
+      link: { href: "#book", label: "work_consult" } },
     { id: "voice",
       client: { ar: "رواد التراجم", en: "Rowwad Translation" },
       title: { ar: "وكيل التعليق الصوتي العربي", en: "Arabic voice-over AI agent" },
@@ -678,20 +708,6 @@ window.SITE = {
 
   // مشاريع قيد التطوير (تظهر تحت «أعمال سابقة»). link اختياري: رابط نسخة عرض عامة إن وُجدت.
   building: [
-    { id: "ops", status: "dev", progress: 90,
-      client: { ar: "لمبارت للأخشاب والنجارة", en: "Lambart, wood and carpentry" },
-      title: { ar: "نظام تشغيل متكامل: من رفع المقاسات حتى التسليم والتحصيل", en: "An end-to-end operations system: from site measurements to handover and collection" },
-      result: { ar: "لوحة إدارة لحظية، وكل موظف يستلم مهامه في حسابه", en: "A live management dashboard, and every employee gets their tasks in their own account" },
-      text: { ar: "النظام مبني على Google Sheets، ولوحة الإدارة مربوطة به وتقرأ بياناته تلقائيًا. كل قسم يعمل في مرحلته، والنظام يفتح الخطوة التالية بنفسه: إصدار المقاسات يفتح التسعيرة، وإرسال العرض يفتح التفاوض، والاتفاق يفتح التنفيذ وجدول الدفعات. ثم يرسل المشاريع وحالاتها إلى حسابات الموظفين، فيستلم كل موظف ما يخص مهمته.", en: "The system runs on Google Sheets, and the management dashboard is connected to it and reads its data automatically. Each department works in its own stage, and the system opens the next step by itself: issued measurements open a quote, a sent quote opens negotiation, and an agreement opens execution and the payment schedule. It then sends projects and their statuses to employees' accounts, so each employee receives what belongs to their role." },
-      points: { ar: ["لوحة إدارة تعرض الإنجاز مقابل الجدول، والتحصيل، وما يحتاج انتباهك", "إرسال المشاريع والحالات إلى حساب كل موظف حسب مهمته", "مجلد على Google Drive لكل مشروع بثمانية أقسام يُنشأ تلقائيًا", "تنبيهات آلية للتأخير والدفعات المستحقة، وسجل لكل تغيير"], en: ["A management dashboard showing progress against schedule, collection and what needs attention", "Projects and statuses sent to each employee's account according to their role", "A Google Drive folder with eight sections created automatically for every project", "Automatic alerts for delays and due payments, and a log of every change"] },
-      steps: { ar: ["نظام يعمل على Google Sheets مع فريق الشركة", "منصة ويب خاصة بالشركة"], en: ["A working system on Google Sheets with the company team", "A dedicated web platform for the company"] },
-      private: true,
-      shots: [
-        { src: "assets/work/carpentry-operations-dashboard-1.webp", w: 1600, h: 789, alt: { ar: "لوحة الإدارة", en: "Management dashboard" } },
-        { src: "assets/work/carpentry-operations-google-sheets-2.webp", w: 1600, h: 786, alt: { ar: "شيت المشاريع الذي تقرأ منه اللوحة", en: "The projects sheet the dashboard reads from" } },
-        { src: "assets/work/carpentry-operations-payments-sheet-3.webp", w: 1600, h: 790, alt: { ar: "شيت الدفعات وحالاتها", en: "The payments sheet and statuses" } },
-        { src: "assets/work/carpentry-operations-drive-folder-4.webp", w: 1524, h: 620, fit: "contain", alt: { ar: "مجلد المشروع على Google Drive", en: "The project folder on Google Drive" } }
-      ] },
     { id: "secretary", status: "dev",
       client: { ar: "تطبيق جوال من تطوير نُظُم", en: "A mobile app built by Nuzm" },
       title: { ar: "سكرتير: سكرتير شخصي بالصوت وباللهجة السعودية", en: "Secretary: a personal voice secretary that understands Saudi dialect" },
@@ -711,17 +727,12 @@ window.SITE = {
       points: { ar: ["تذكير آلي على واتساب في موعد الاستحقاق", "تسجيل وعود السداد ومتابعتها", "تصنيف ائتماني لكل عميل", "مطابقة مع النظام المحاسبي"], en: ["Automatic WhatsApp reminders on the due date", "Payment promises recorded and followed up", "A credit rating for each customer", "Reconciliation with the accounting system"] },
       steps: { ar: ["تجهيز نسخة الإطلاق", "فتح التجربة للمنشآت"], en: ["Preparing the launch version", "Opening trials to businesses"] },
       shots: [{ src: "assets/work/receivables-collection-platform-dhimma.webp", w: 1234, h: 690, alt: { ar: "واجهة منصة ذِمّة", en: "The Dhimma platform" } }] },
-    { id: "hr", status: "future",
+    { id: "hr", status: "study",
       client: { ar: "منصة سحابية للمنشآت الصغيرة والمتوسطة", en: "A cloud platform for small and mid-sized businesses" },
       title: { ar: "منصة موارد بشرية متكاملة مع استشارات HR", en: "An integrated HR platform with HR consulting" },
       text: { ar: "تجمع إدارة الموظفين والعقود والحضور والإجازات والرواتب في منصة واحدة على الويب والجوال، مع قسم «استشر خبير HR» يجيب عن أسئلة نظام العمل أو يحيلها إلى مستشار متخصص.", en: "Brings employees, contracts, attendance, leave and payroll into one platform on web and mobile, with an \u201cAsk an HR expert\u201d section that answers labor-law questions or routes them to a specialist consultant." },
       tags: { ar: ["ويب وتطبيق جوال", "قابلة للربط مع مدد وقوى والتأمينات", "مساعد ذكاء اصطناعي"], en: ["Web and mobile app", "Ready to connect with Mudad, Qiwa and GOSI", "AI assistant"] },
-      steps: { ar: ["التصور التقني والمعمارية", "النسخة الأولى"], en: ["Technical concept and architecture", "First version"] } },
-    { id: "elite", status: "future",
-      client: { ar: "منصة رقمية للزواج", en: "A digital marriage platform" },
-      title: { ar: "منصة ربط للزواج بين النخبة والمتعلمين", en: "A marriage-matching platform for accomplished, educated people" },
-      text: { ar: "تربط بين النخبة والمتعلمين بهدف الزواج، من خلال التعرّف على الاهتمامات المشتركة المهنية أو الدراسية.", en: "Connects accomplished, educated people for marriage by identifying shared professional or academic interests." },
-      steps: { ar: ["دراسة الجدوى", "بناء النسخة الأولى"], en: ["Feasibility study", "Building the first version"] } }
+      steps: { ar: ["التخطيط والدراسة", "التصور التقني والنسخة الأولى"], en: ["Planning and study", "Technical concept and first version"] } }
   ],
 
   // طريقة العمل: خارطة رحلة من ست مراحل في ثلاثة أطوار.
@@ -781,7 +792,9 @@ window.SITE = {
 
   faq: [
     { q: { ar: "ما الذي تقدمه نُظُم للحلول الذكية؟", en: "What does Nuzm Smart Solutions do?" },
-      a: { ar: "نُظُم شركة في الرياض تدرس طريقة عمل فريقكم ثم تبني النظام الذي يختصرها: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة الأعمال المتكررة.", en: "Nuzm is a Riyadh company that studies how your team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate repetitive work." } },
+      a: { ar: "نُظُم شركة في الرياض تدرس طريقة عمل فريقكم ثم تبني النظام الذي يختصرها: أنظمة إدارة داخلية، ولوحات متابعة لحظية، ووكلاء ذكاء اصطناعي وموظف رقمي يرد على العملاء، وربط الأنظمة وأتمتة الأعمال المتكررة. وتقدّم استشارات ودراسات جدوى للمشاريع الجديدة.", en: "Nuzm is a Riyadh company that studies how your team works and then builds the system that streamlines it: internal management systems, live dashboards, AI agents and a digital employee that answers customers, and integrations that automate repetitive work. It also offers consulting and feasibility studies for new projects." } },
+    { q: { ar: "هل تقدّمون استشارات ودراسات جدوى؟", en: "Do you offer consulting and feasibility studies?" },
+      a: { ar: "نعم. في جلسات استشارية ندرس السوق والمنافسين واللوائح والأرقام، ونحصر العملاء المحتملين، ونساعدكم في الاسم والهوية وشكل المنتج وطريقة بنائه ومصادر دخله وخطة كسب أول العملاء. فكرة مشروعكم وبياناته تبقى سرية.", en: "Yes. In consulting sessions we study the market, competitors, regulation and numbers, count your prospective customers, and help with the name and identity, the shape of the product and how to build it, its revenue streams and a plan to win the first customers. Your idea and data stay confidential." } },
     { q: { ar: "ما هو الموظف الرقمي؟", en: "What is a digital employee?" },
       a: { ar: "وكيل ذكاء اصطناعي يرد على عملائكم بالكتابة أو بالاتصال وبلهجتهم، يحجز المواعيد ويسجّل الطلبات في نظامكم، ويحوّل المحادثة إلى الموظف المختص عند الحاجة. يمكنكم تجربته مباشرة في قسم «جرّب بنفسك» في هذه الصفحة.", en: "An AI agent that answers your customers by chat or phone in their own dialect, books appointments, records requests in your system, and hands the conversation to the right staff member when needed. You can try it live in the \"Try it live\" section of this page." } },
     { q: { ar: "لمن تكون ملكية النظام بعد التسليم؟", en: "Who owns the system after handover?" },
